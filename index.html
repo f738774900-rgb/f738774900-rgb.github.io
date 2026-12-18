@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="الموقع الشخصي لابن الحداد، طالب تقنية معلومات.">
+  <title>ابن الحداد | IT Student</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="العودة إلى الصفحة الرئيسية">
+        <span class="brand-mark">IH</span>
+        <span data-i18n="brand">ابن الحداد</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about" data-i18n="navAbout">من أنا</a>
+        <a href="#skills" data-i18n="navSkills">المهارات</a>
+        <a href="#projects" data-i18n="navProjects">الأعمال</a>
+        <a href="#contact" class="nav-cta" data-i18n="navContact">تواصل معي</a>
+        <button class="language-button" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">طالب تقني · مهتم بالمعلوماتية</p>
+        <h1><span data-i18n="heroTitleStart">مرحباً، أنا</span><br><strong data-i18n="heroName">ابن الحداد</strong></h1>
+        <p class="hero-text" data-i18n="heroText">
+          طالب جامعي أدرس تقنية المعلومات، وأطوّر مهاراتي في البرمجة، الشبكات، وحلول التقنية العملية.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects" data-i18n="viewWork">شاهد أعمالي</a>
+          <a class="button button-secondary" href="#contact" data-i18n="contactMe">تواصل معي</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="تقنية المعلومات">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="profile-icon" aria-hidden="true">&lt;/&gt;</div>
+          <span data-i18n="profileLabel">Technology Enthusiast</span>
+        </div>
+        <div class="tech-chip chip-one">IT</div>
+        <div class="tech-chip chip-two">Code</div>
+        <div class="tech-chip chip-three">Network</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="aboutKicker">نبذة بسيطة</p>
+        <h2 data-i18n="aboutTitle">من أنا؟</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-main" data-i18n="aboutText">
+          أنا طالب جامعي متخصص في تقنية المعلومات، أحب تحويل الأفكار إلى حلول تقنية واضحة وسهلة الاستخدام. أعمل على بناء أساس قوي في البرمجة، أنظمة التشغيل، والشبكات، وأتطلع إلى تطوير مشاريعي ومهاراتي باستمرار.
+        </p>
+        <div class="about-facts">
+          <div><strong>IT</strong><span data-i18n="factStudy">دراسة جامعية</span></div>
+          <div><strong>∞</strong><span data-i18n="factLearning">تعلم مستمر</span></div>
+          <div><strong>3</strong><span data-i18n="factAreas">مجالات رئيسية</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="skillsKicker">مجالات اهتمامي</p>
+          <h2 data-i18n="skillsTitle">المهارات والتقنيات</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">01</div>
+            <h3 data-i18n="skillProgramming">البرمجة</h3>
+            <p data-i18n="skillProgrammingText">تطوير تطبيقات ومواقع وبرمجة حلول للمشكلات التقنية.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">02</div>
+            <h3 data-i18n="skillNetworks">الشبكات</h3>
+            <p data-i18n="skillNetworksText">فهم البنية الشبكية، الاتصال، والحلول الأساسية للأجهزة والشبكات.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">03</div>
+            <h3 data-i18n="skillSupport">دعم التقنية</h3>
+            <p data-i18n="skillSupportText">استكشاف الأعطال، إعداد الأنظمة، وحل مشكلات التقنية العامة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="projectsKicker">معرض الأعمال</p>
+        <h2 data-i18n="projectsTitle">مشاريعي</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-preview preview-one">
+            <div class="window-bar"><i></i><i></i><i></i></div>
+            <div class="preview-layout">
+              <div></div><div></div><div></div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p data-i18n="projectType">مشروع أكاديمي</p>
+            <h3 data-i18n="projectOneTitle">مشروع ويب تجريبي</h3>
+            <span data-i18n="projectPlaceholder">أضف وصفاً وصورة لمشروعك هنا.</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview preview-two">
+            <div class="terminal-line"></div>
+            <div class="terminal-line short"></div>
+            <div class="terminal-line"></div>
+          </div>
+          <div class="project-content">
+            <p data-i18n="projectType2">مشروع تقني</p>
+            <h3 data-i18n="projectTwoTitle">مساحة لمشروع جديد</h3>
+            <span data-i18n="projectPlaceholder">أضف وصفاً وصورة لمشروعك هنا.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <div>
+        <p class="section-kicker" data-i18n="contactKicker">لنبدأ التواصل</p>
+        <h2 data-i18n="contactTitle">هل لديك فكرة أو مشروع؟</h2>
+      </div>
+      <a class="button button-light" href="mailto:example@email.com" data-i18n="sendEmail">راسلني عبر البريد</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <a class="brand" href="#home"><span class="brand-mark">IH</span><span data-i18n="brand">ابن الحداد</span></a>
+      <p>© <span id="year"></span> <span data-i18n="rights">جميع الحقوق محفوظة</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
